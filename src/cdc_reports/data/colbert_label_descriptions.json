@@ -1,0 +1,10 @@
+{
+  "RandomViolence_c": "Victim was killed by a random act of violence.",
+  "Brawl_c": "A mutual physical fight between 3 or more individuals resulted in the death of individuals involved in the fight or bystanders or individuals trying to stop the argument.",
+  "DrugInvolvement_c": "Drug dealing, drug trade, or drug use is suspected to have played a role in precipitating the incident.",
+  "Argument_c": "An argument or conflict led to the victim's death.",
+  "IntimatePartnerViolence_c": "Homicide or legal intervention death was related to immediate or ongoing conflict or violence between current or former intimate partners.",
+  "DeathAbuse_c": "Violent death was directly related to, or precipitated by, abuse (physical, mental, or emotional) or neglect (physical, medical, or emotional) by a caretaker.",
+  "SubstanceAbuseOther_c": "Victim had a non-alcohol related substance abuse problem.",
+  "PrecipitatedbyOtherCrime_c": "Death was precipitated by another serious crime such as drug dealing or robbery."
+}
